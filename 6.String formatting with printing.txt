@@ -1,0 +1,41 @@
+String formatting with printing.
+my_name = “jose”
+Print(“Hello” + my_name)
+
+There are multiple ways to format a strings for printing variable in them.
+This is known as string interpolation.
+Two methods.
+.format() – preferable
+f-strings (formatted string literals)
+.format
+Print(“this is a string { } .format(“INSERTED”))
+This is a string INSERTED
+Print(“The {} {} {} {}.format (‘fox’,’brown’,’quick’))
+The fox brown quick
+Print(“The { 2 } { 1 } { 0 } .format(“fox”, ”brown”, ”quick”))
+The quick brown fox
+Print(“The {q} {b} {f} .format(f=”fox”,b=”brown”,q=”quick”)) – preferable
+The quick brown fox
+
+Float formatting follows “{value: width: precision f}”
+Result = 100 / 777
+Result
+o/p  0.1287001287001287
+print(“the result was { r:1. }”. format( r = result))
+The result was 0.1287001287001287
+“{value: width: precision f}”
+Value we can put the variable name here
+width is usually the white space
+precision  how many characters we need after the dot from the result upto 3 or 5 or 8
+
+f’string:
+name = “raj”
+print(f”Hello, my name is {name}”)
+o/p  Hello, my name is raj
+
+name = “Sam”
+age = 3
+print(f” His name is {name} and his age is {age}”)
+His name is Sam and his age is 3.
+
+f string literals to inject and interpolate strings this way.

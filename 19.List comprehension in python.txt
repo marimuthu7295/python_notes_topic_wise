@@ -1,0 +1,72 @@
+List comprehension in python:
+	list comprehension are unique way of quickly creating a list with python.
+	
+	if you find yourself using a for loop along with .append() to create a list, list comprehension are a good alternative.
+	
+	open jupyter notebook!
+	
+	mystring = 'hello'
+	mylist = []
+	for letter in mystring:
+		mylist.append(letter)
+	mylist
+	
+	o/p:
+	['h','e','l','l','o']
+	
+	mystring = 'hello'
+	mylist = []
+	mylist = [letter for letter in mystring]
+	mylist
+	['h','e','l','l','o']
+	
+	list comprehension --
+	the logic is essentially a 
+	letter(element) for letter(element) in iterable_object
+	
+	mylist = []
+	mylist = [x for x in "worldtwo"]
+	mylist
+	o/p:
+	['w','o','r','d','t','w','o']
+	
+	mylist = [ num for num in range(0,11) ]
+	mylist
+	o/p:
+	[0,1,2,3,4,5,6,7,8,9,10]
+	
+	here we are going to append num in that list so we put num in starting of the list.
+
+	
+	whatever we are going to be append we can put in the starting of the list.
+	
+	we can do if/else in list comprehension:
+		yes.
+		
+	but, readability and reproductivity in your python code should be important.
+	
+	not trying to do slick one-liners
+	
+	it's hard to read once we came back.
+	
+	if / else inside list comprehension:
+	
+	results = [x if x%2 == 0 else "odd" for x in range(0,11) ]
+	 
+	nested_loop in list comprehension
+	
+	mylist = []
+	for x in [2,4,6]:
+		for y in [100,200,300]:
+			mylist.append(x*y)
+	
+	mylist
+	
+	output: [ 200,400,600,400,800,1200,600,1200,1800 ]
+
+	
+	if we can do in a list comprehension readability chance is little bit difficult.
+	
+	mylist = [ x*y for x in [2,4,6] for y in y in [100,200,300]]
+	
+	

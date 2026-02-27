@@ -1,0 +1,47 @@
+Useful operators in python
+
+range
+
+mylist = [1,2,3]
+for num in range(10)
+	print(num)
+	
+o/p:
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+for num in range(3,10)
+	print(num)
+
+o/p:
+3
+4
+5
+6
+7
+8
+9
+
+for num in range(0,11,2)
+	print(num)
+
+o/p:
+0
+2
+4
+6
+8
+10
+
+list(range(0,11,2))
+[0,2,4,6,8,10]
+
+generators is a special type of function is used to generate information instead of saving into memory. instead of storing a huge amount of data into a memory.

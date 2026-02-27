@@ -1,0 +1,44 @@
+String property and methods
+Immutability
+Cann’t change
+name = “sam”
+name [0] = ‘P’
+‘str’ object does not support item assignment
+We can’t get one element or string to get reassigned.
+String doesn’t work like this way.
+We can do the cancat
+Multiple string concatenation
+Letter = “z”
+Letter  *  10
+Ouptput: Zzzzzzzzzz
+2 + 3
+5
+‘2’ + ‘3’
+‘23’
+Build in string in python,
+Objects in python usuall have build in methods
+And these methods are essentially the functions that are inside the object.
+X = “hello world”
+x.(all attributes and methods are available in string object)
+x.upper()
+HELLO WORLD
+It doesn’t change the original value
+It will just show the methods
+- don’t forgot paranthesis
+X = “Hi this is  a string”
+x.split()
+[“Hi”, “this”, “is”, “a”, “string”]
+x.split(i)
+[“H”, ”th”, “s”, “s a str”, “ng” ]
+The character I is removed.
+name = “sam”
+Last_letters = name[1:]
+Output  “am”
+Concat(“p” + last_letters)
+Output: pam 
+
+String FAQ:
+1.are strings mutable?
+Strings are not mutable (meaning you can’t use indexing to change individual elements of a string)
+2. How to create comments in my code?
+You can use the hashtag # to create comments in your code.

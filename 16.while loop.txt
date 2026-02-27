@@ -1,0 +1,99 @@
+Python while loop:
+
+while loop will continue to execute a block of code while some conditions remain True.
+
+or while my pets are still hungry, keep provide_foods to my pets.
+
+syntax:
+	while some_boolean_condition:
+		#do something
+		
+use a comparision opeator check:
+while some conditions are true, == true,  or false
+
+	while some_boolean_condition:
+		#do something
+	else:
+		#do something different
+		
+x = 0
+while x <= 5:
+    print(f"the current value of x is {x}")
+    x+=1
+else:
+    print("x is not less than 5") 
+	
+o/p:	
+The current value of x is 0
+The current value of x is 1
+The current value of x is 2    
+The current value of x is 3    
+The current value of x is 4    
+The current value of x is 5    
+x is not less than 5
+
+three keywords mainly useful with loops:
+	we can use break, continue, and pass statements in our loops to add additional functionality for various cases.
+	the three statements are defined by:
+	
+	break: breaks out of the current closet enclosing loop.
+	continue: goes to the top of the closet enclosing loop.
+	pass: does nothing at all.
+	(break,continue,pass are keywords.)
+	Pass: does nothing at all
+	
+	x = [1,2,3]
+	for item in x:
+		#comment
+		
+	syntax error: unexpected EOF while parsing...
+	expected to tell something here after the new block started.
+	
+	x = [1,2,3]
+	for item in x:
+		pass
+	
+	the pass keyword when lot of programmers keep it as a placeholder to avoid syntax error, or errors.
+	
+	incase if i just don't want to fulfill the for loop code then i can just use the pass keyword.. then it will avoid the error,,,
+	then later i can fill the for loop.
+	
+	we can use pass keyword while using functions and methods.
+	
+	Continue:
+		goes to the top of the closet enclosing loop.
+		
+	mystring  = "sammy"
+	for letter in mystring:
+		if letter == 'a':
+		continue
+		print(letter)
+		
+	S
+	m
+	m
+	y
+	
+	mystring  = "sammy"
+	for letter in mystring:
+		if letter == 'a':
+			break
+		print(letter)
+	
+	output:
+	S
+	
+	break : breaks the loop and stops the loop.
+	
+    this is very useful when using with "while" statement.
+	
+x = 1 
+while x < 5 :
+	if x == 2:
+		break
+	print(x)
+	x += 1
+	
+o/p:
+	1
+	2

@@ -1,0 +1,187 @@
+Useful operators in python:
+	a few built-in-functions and operators keywords in python.
+	
+enumerate:
+	index_count = 0
+	
+	for letter in "abc":
+		print("at index {} the letter is {}".format(index_count,letter))
+		index_count += 1
+		
+o/p:
+	at index 0 the letter is a
+	at index 1 the letter is b
+	at index 2 the letter is c
+	at index 3 the letter is d
+	at index 4 the letter is enumerate
+	
+	word = "abcde"
+
+	for item in enumerate(word):
+		print(item)
+		
+if we can ran this we can get output as tuple containing a index position and value.
+
+o/p:
+
+(0,'a')
+(1,'b')
+(2,'c')
+(3,'d')
+(4,'e')
+
+	word = "abcde"
+
+	for index,letter in enumerate(word):
+		print(index)
+		print(letter)
+	
+o/p:
+0
+a
+1
+b 
+2
+c 
+3
+d
+4
+e 
+		
+Zip function:
+	opposite to enumerate.
+	
+mylist1 = [1,2,3]
+mylist2 = ['a','b','c']
+for item in zip(mylist1,mylist2):
+	print(item)
+
+
+by using that we can get the result as tuple.
+
+this is kind a tuple unpacking.
+
+a lot of python built in functions of python return back a list of tuples and this is one such function.
+
+
+o/p:
+	
+(1, 'a')
+(2, 'b')
+(3, 'c')
+
+mylist1 = [1,2,3]
+mylist2 = ['a','b','c']
+mylist3 = ['100','200','300']
+for item in zip(mylist1,mylist2,mylist3):
+	print(item)
+
+o/p:
+
+(1, 'a','100')
+(2, 'b','200')
+(3, 'c','300')
+
+
+mylist1 = [1,2,3]
+mylist2 = ['a','b','c']
+list(zip(mylist1,mylist2))
+
+o/p:
+[(1, 'a'),(2, 'b'),(3, 'c')]
+
+'x' in ['x','y','z']
+True
+
+2 in [1,2,3]
+True
+
+x in [1,2,3]
+False
+
+"mykey" in {"mykey": 345}
+True
+
+d = {"mykey": 345}
+345 in d.value()
+
+True
+
+d = {"mykey": 345}
+345 in d.keys()
+
+False
+
+mylist = [10,20,30,40,100]
+
+min(mylist)
+10
+
+max(maxlist)
+100
+
+importing from a library
+
+from random import shuffle
+
+mylist = [1,2,3,4,5,6,7,8,9]
+
+shuffle(mylist)
+	this is a none type
+	this will return nothing because this is a in place function.
+	meaning it operates in-places on that list.
+
+mylist
+
+o/p: output is shuffled:
+
+[1,6,3,4,7,8,9,5,2]
+
+from random import randint
+
+randint(0,100)
+
+o/p:
+79
+
+randint(0,100)
+
+o/p:
+34
+
+every time when we generate we can get a new number based on random.
+
+from random import randint
+
+randint(0,100)
+
+79
+
+randint(0,100)
+
+86
+
+mynum = randint(0,100)
+
+mynum
+
+o/p:
+3
+
+
+
+result = input("enter a numer here: ")
+
+enter a number here: 52
+
+result 
+52
+
+input function accepts as a string.
+
+result = int(input("enter a numer here: "))
+enter a number here: 52
+
+type(result)
+
+o/p: int

@@ -1,0 +1,37 @@
+Methods and python Documentation:
+	built-in objects in python have a variety of methods you can use!
+	
+	let's explore in a bit more detail how to find methods and how to get information about them.
+	
+	methods are essentially functions that are built into the objects.
+	
+	we will see how to create methods and objects using object-oriented programming and classes.
+	
+	now we will see how to find methods and how to get information about them for built-in objects in python.
+	
+	
+Methods and built in objects:
+	
+		mylist = [1,2,3]
+		mylist.append(4)
+		mylist
+		[1,2,3,4]
+		mylist.pop()
+		4
+		mylist
+		[1,2,3]
+		
+In jypyter notebook
+	type your list name
+	
+	mylist.(press tab ) we can see the list of attributes and methods available for on that objects.
+	
+	help function -- help ()
+	mylist = [1,2,3]
+	help(mylist.insert)
+	help()
+	
+	We can get the documentation.
+	
+To read official documentation:
+	check the site ::  docs.python.org/3

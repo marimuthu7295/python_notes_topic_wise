@@ -1,0 +1,77 @@
+Lambda Expression:
+	converting a function step by step into Lambda Expression.
+	
+def square(num):	
+		resutl = num ** 2
+		return result
+
+square(3)
+
+o/p:
+9
+
+def square(num):	
+		return num ** 2
+		 
+square(3)
+
+o/p:
+9
+
+def square(num): return num ** 2
+
+lambda expression also known as anonymous function because some functioality we only use one time.
+
+because of that we don't use name nor the def keyword.
+
+def square(num): return num ** 2
+
+lambda num: num ** 2 --> This is a lambda expression
+
+square = lambda num: num ** 2
+
+square(3)
+
+output:
+9
+
+we don't really assign a variable name to store the lambda.
+
+we conjuctions with other function such as map and filter
+
+The best practice
+
+list(map(lambda num:num ** 2,mynums))
+
+[1,4,9,16,25,36]
+
+------
+
+lambda with filter function:
+
+def check_even(num):
+	return num % 2 == 0
+
+mynums = [1,2,3,4,5,6]
+
+list(filter(lambda num: num % 2 == 0 ,mynums))
+
+o/p:
+[2,4,6]
+
+names = ['Andy','Eve','Sally']
+
+list(map(lambda name:namep[0],names))
+
+o/p:
+
+['A','E','S']
+
+names = ['Andy','Eve','Sally']
+
+list(map(lambda name:name[::-1],names))
+
+o/p:
+
+['ydnA','evE','yllaS']
+

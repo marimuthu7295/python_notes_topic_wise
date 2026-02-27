@@ -1,0 +1,9 @@
+Strings:
+Strings are sequence of characters, using the syntax of either single quotes or double quotes
+‘hello’
+“hello”
+“hi there”
+Character : h 	e 	l	 l	  o  
+Index     : 0 	1 	2 	 3 	  4 
+Reverse   :-5  -4  -3   -2    -1
+Index

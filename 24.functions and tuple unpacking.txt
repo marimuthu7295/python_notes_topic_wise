@@ -1,0 +1,61 @@
+functions and tuple unpacking
+
+stock_prices = [("apple",200),("Google",400),("OpenAI",100)]
+for item in stock_prices:
+	print(item)
+	
+("apple",200)
+("Google",400)
+("OpenAI",100)	
+
+stock_prices = [("apple",200),("Google",400),("OpenAI",100)]
+for ticker,price in stock_price:
+	print(ticker)
+
+apple
+Google
+OpenAI
+	
+	
+	
+work_hours = [("abby",100),("billy",400),("cassie",800)]
+
+def employee_check(work_hours):
+
+typically we can have placeholder variable when it comes to logic at the top of a function.
+
+work_hours = [("abby",100),("billy",4000),("cassie",800)]
+def employee_check(work_hours):
+	current_max = 0
+	employee_of_month = ' '
+	for employee,hours in work_hours:
+		if hours > current_max:
+			current_max = hours
+			employee_of_month = employee
+		else:
+			pass
+#return
+	return(employee_of_month,current_max)
+result = employee_check(work_hours)
+
+name,hours = employee_check(work_hours)
+
+result
+("billy",4000)
+
+name
+"Billy"
+
+hours
+4000
+
+name,hour,location = employee_check(work_hours)
+
+error--> value error : not enough values to unpack (expected 3, got 2)
+
+for that use "item"
+
+item = employee_check(work_hours)
+
+item
+("billy", 400)

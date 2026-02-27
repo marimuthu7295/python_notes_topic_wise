@@ -1,0 +1,85 @@
+Logic with python functions:
+	logic functions - for loop, while loop, if , if else statements
+	
+	logic functions with python.
+	
+	2 % 2
+	0
+	
+	3 % 2
+	1
+	
+	41 % 40
+	1
+	
+	20 % 2 == 0
+	True
+	
+	21 % 2 == 0
+	False
+	
+	def even_check(number):
+		result = number % 2 == 0
+		return result
+	
+	even_check(20)
+	O/P:
+	True
+	
+	even_check(21)
+	o/p:
+	
+	False
+	
+	We can also type 
+	
+	def even_check(number):
+		return number % 2 == 0
+		
+Program:
+		def check_even_number(num_list):
+			for number in num_list:
+				if number % 2 == 0:
+					return True
+				else:
+					pass
+		check_even_number([1,3,5,7])	
+		
+return is present inside of the function. not the end of function.
+
+we can have a multiple return inside the function.
+
+return statement as essentially going to break off the entire function.
+and end the function call.
+
+
+Program:
+			def check_even_number(num_list):
+			for number in num_list:
+				if number % 2 == 0:
+					return True
+				else:
+					pass
+			return False
+			
+		    check_even_number([1,3,5,7])
+		
+			output:
+				False
+					
+when we need multiple return statements we will use the "Pass".
+		
+		def check_even_number(num_list):
+		#return all the even numbers in a list
+		# placeholder variable
+			even_numbers = [ ]
+			for number in num_list:
+				if number % 2 == 0:
+					even.numbers.append(number)
+				else:
+					pass
+			return even_numbers 
+	
+		check_even_number([1,3,8,10,12,15,18,35])
+	
+	

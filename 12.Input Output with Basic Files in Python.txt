@@ -1,0 +1,109 @@
+before we finish this section, let's quickly go over to perform simple I/O with basic.txt files.
+
+We'll also discuss file paths on your computer. 
+
+work with other files audio,pdf,video files and etc...
+
+only work with jupyter notebook
+
+%%writefile myfile_name.txt
+hello this the text file
+this is the second line
+this is the third line
+
+myfile = open('myfile.txt')
+
+[Error's no 2] no such file or directory:
+
+to check where your current jupyter notebook is :
+
+pwd
+
+c:\\users\muthu\documents\python -- the file we created path
+
+myfile = open("filename.txt")
+
+myfile.read()
+
+hello this the text file\nthis is the second line\nthis is the third line
+
+provide answer in the text file
+
+myfile.read()
+
+''
+
+give nothing because the cursor will move to the end of the line...
+
+
+for that we need to make the cursor in the starting line
+
+myfile.seek(0)
+
+myfile.read()
+
+then it worked fine....
+
+contents_of_text_file = myfile.read()
+
+print(contents_of_text_file)
+
+again
+
+myfile.seek(0)
+
+myfile.readlines()
+
+['hello this the text file \n,
+this is the second line \n,
+his is the third line']
+
+.read()
+everything as as string
+.readline() 
+get all list where each element represents a line. (as file prsented)
+
+file location:
+	if want to open files at another location on your computer, simple pass in the entire file path.
+	
+	for windows you need to use double \ so python doesn't treat the second \ as an escape character, a file path is in the form:
+	
+	myfile = open ("c:\\users\\username\\folder\\test.txt")
+	
+	for macos and linux you use slashes in the opposite direction:
+	
+	myfile = open ("/users/youusername/folder/myfile.txt")
+	
+	if username is as we set as name so python don't want to get confused \n as new line
+	
+	
+once we done work then close the file
+
+inorder to not get any errors 
+
+if we open this file from different path and then trying to delete it --> then error came python is still using this file
+
+to avoid such errors we can use 
+
+myfile.close()
+
+use special with statement
+
+with open(myfile.txt) as my_new_file:
+	contents = my_new_file.read()
+	
+if we create like this then we don't need to close the file name.
+
+write the files and rewrite the files
+put the cursor in --> withopen ('myfile.txt)
+before the first single quotes and press shift + tab
+
+mode r --> read only
+mode w --> write only(will overwrite files or create new)
+mode a  --> append only  --> only permissions
+mode r+ --> reading and writing
+mode w+ --> writing and reading (overwriting existing file or create a new file)
+
+with open("my_new_file.txt")
+
+ 

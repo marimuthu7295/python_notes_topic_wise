@@ -1,0 +1,60 @@
+Lambda Expressions Map:
+	these are known as quicky create anonymous functions.
+Basically use one time ue functions we don't really name.
+we just use them one time.
+and then never reference them again.
+
+map functions that is built in python.
+filter function that's built into python.
+
+map(func,*iterables)
+
+def square(num):
+	return num ** 2
+
+my_nums = [1,2,3,4,5]
+
+now i want to apply a square function to every single number in the my_nums list.
+
+to do that in for loop that will take a lot of time and code....
+
+instead of that we can use the take the advantage of the map function.
+
+map(suqare,my_nums)
+
+output:
+<map at 0x2a72cad8080>
+
+it give the memory location.
+
+def square(num):
+	return num ** 2
+my_nums = [1,2,3,4,5]
+for num in map(square,my_nums):
+	print(item)
+
+output:
+1
+4
+9
+16
+25
+
+list(map(square,my_nums))
+[1,4,9,16,25]
+
+
+def splicer(mystring):
+	if len(mystring)%2 == 0:
+		return "EVEN"
+	else:
+		return mystring[0]
+names = ['Andy','Eve','Sally']
+list(map(slicer,names))
+
+o/p:
+['Even','E','S']
+
+
+
+

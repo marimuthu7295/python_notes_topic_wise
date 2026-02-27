@@ -1,0 +1,93 @@
+python Comparison operators:
+	 return back boolean values by using comparisons.
+	 
+Booleans:
+	For the following quiz questions, we will get a preview of comparison operators. In the table below, a=3 and b=4.
+
+Operator	Description	
+==	If the values of two operands are equal, then the condition becomes true.	(a == b) is not true.
+!=	If values of two operands are not equal, then condition becomes true.	(a != b) is true.
+>	If the value of left operand is greater than the value of right operand, then condition becomes true.	(a > b) is not true.
+<	If the value of left operand is less than the value of right operand, then condition becomes true.	(a < b) is true.
+>=	If the value of left operand is greater than or equal to the value of right operand, then condition becomes true.(a >= b) 	
+    is not true.
+<=	If the value of left operand is less than or equal to the value of right operand, then condition becomes true.(a <= b) 
+    is true.
+
+# Answer before running cell
+2 > 3
+False
+# Answer before running cell
+3 <= 2
+False
+# Answer before running cell
+3 == 2.0
+False
+# Answer before running cell
+3.0 == 3
+True
+# Answer before running cell
+2.0 == 2
+True
+# Answer before running cell
+4**0.5 != 2
+False
+Final Question: What is the boolean output of the cell block below?
+
+# two nested lists
+l_one = [1,2,[3,4]]
+l_two = [1,2,{'k1':4}]
+
+# True or False?
+l_one[2][0] >= l_two[2]['k1']
+False
+
+Chaining Comparision Operators:
+
+we can use logical opeartors to combine comparisions:
+	and 
+	or
+	not
+
+lets explore how to use these!
+
+1 < 2
+True
+
+2<3
+True
+
+1<2<3
+True
+
+1<2>3 here 1<2 is true and 2>3 is false
+False
+
+1 < 2 and 2 > 3 
+False
+
+1 < 2 and 2 < 3
+True
+
+1 < 2 or 2 > 3
+True
+
+('h' == 'h') and (2 == 2)
+True
+
+1 == 1 or 2 == 2 
+True
+
+100 == 1 or 2 == 2
+True
+
+
+NOT (!) -- Opposite to boolean 
+NOT 1 == 1
+False
+
+Not 400 > 5000
+True
+
+100 != 1 and 2 == 2
+True

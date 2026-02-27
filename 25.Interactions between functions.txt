@@ -1,0 +1,108 @@
+Interaction between python functions:
+	typically a python script or notebook contains several functions interacting with each other.
+	
+	let's create a few functions to mimc the carnival guessing game "Three Cup Monte"
+	
+	example = [1,2,3,4,5,6,7]
+	from random import shuffle
+	shuffle(example)
+	example
+	
+	output:
+		[1,4,3,2,5,6,7]
+	
+	example = [1,2,3,4,5,6,7]
+	from random import shuffle
+	result = shuffle(example)
+	result
+	
+	output:
+		no output bcoz all of the things are happening in all in one place.
+		
+so create our own list.
+
+example = [1,2,3,4,5,6,7]
+
+def shuffle_list(mylist):
+	shuffle(mylist)
+	return mylist
+result = shuffle_list(example)
+result
+
+output:
+[1,7,4,2,6,5,3]
+
+Game:
+
+mylist = [" ","O"," "]
+shuffle_list(mylist)
+def player_guess():
+	guess = " "
+	while guess not in ["0","1","2"]:
+		guess = input("pick a number: 0,1 or 2")
+		#to check if the input is correct we use the while loop
+	return int(guess)
+	
+	player_guess()
+	
+	myindex = player_guess()
+	
+	myindex
+	
+	o/p:
+		2
+		
+	def check_guess(mylist,guess)
+		if mylist[guess] == "O"
+			print("correct!")
+		else:
+			print("wrong guess!")
+			print(mylist)
+			
+	#break_down
+		
+	#Initial list
+	mylist = [" ", "O"," "]
+	
+	#shuffle list
+	mixedup_list = shuffle_list(mylist)
+	
+	#user guess
+	guess = player_guess( )
+	
+	#check guess
+	check_guess(mixedup_list,guess)
+	
+Code:
+from random import shuffle
+
+def shuffle_list(mylist):
+    shuffle(mylist)
+    return mylist
+
+def player_guess():
+    guess = ""
+    
+    while guess not in ["0", "1", "2"]:
+        guess = input("Pick a number: 0, 1, or 2: ")
+    
+    return int(guess)
+
+def check_guess(mylist, guess):
+    if mylist[guess] == "O":
+        print("Correct!")
+    else:
+        print("Wrong guess!")
+        print(mylist)
+
+# Initial list
+mylist = [" ", "O", " "]
+
+# Shuffle list properly
+mixedup_list = shuffle_list(mylist)
+
+# Get user guess
+guess = player_guess()
+
+# Check result
+check_guess(mixedup_list, guess)

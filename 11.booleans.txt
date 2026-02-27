@@ -1,0 +1,13 @@
+Booleans
+	booleans are operators that allow you to convey true or false statements.
+	
+	These are very important later on when we deal with control flow and logic!
+	
+	When some condition is "True"
+	Then execute the code.
+	
+	we don't use them directly
+	
+	by using comparision and logical opeartor that return a boolean value.
+	
+	True or False -- First letter Capitol

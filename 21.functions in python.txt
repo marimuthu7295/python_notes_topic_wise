@@ -1,0 +1,121 @@
+Functions in python.
+
+creating a clean repeatable code is a key part of becoming an effective programmer.
+
+functions allow us to create blocks of code that can be easily executed many times, without needing to constantly rewrite the entire block of code.
+
+def keyword:
+	
+	creating a fucntion requires a very specific syntax, including the def keyword, correct indentation, and proper structure.
+	let's get an overview of a python function structure.
+	
+	def name_of_function():
+	
+	def keyword telling python this is a function.
+	
+	name_of_function --> snake case _ _ _ _ all in lower case
+	
+	mostly in python for creating a name for function they will use snakecase.
+	
+	in object oriented programming "class calls" using camel casing.
+	
+	when naming functions kindly use snake_casing...
+	
+	finally the parenthesis  at the end. later on we can pass in arguments/paremeters into the function.
+	
+	a colon indicates an upcoming indented block. everything indented is then "inside" the function.
+	
+	'''
+		multi line string to describe function. / this will comment out 
+	'''
+	everything inside the fucntion intented.
+	
+	def name_of_function():
+		'''
+			docstring explains function / comment out
+		,,,
+		
+		print ("hello")
+		
+	"""write the code we wanted whenever we call the function""""
+	
+	function can get complicate when such as actually accepting a parameter or arguments such as name here....
+	
+	def user(name):
+		here name is just a variable name i put it here,,,,
+		
+		we can use this as arguments to be passed by the user.
+		
+		def name_of_function(name):
+			print("hello world " + name)
+
+		name_of_function("mari")
+		
+		here (name) is a parameter
+	    ("mari") is a argument
+		
+parameter -- function definition -- placeholder variable
+argument  -- function call		 -- actual value passed
+
+typically we use the return keyword to send back the result of the function, instead of just printing it out.
+
+"""return allows us to assign the output of the function to a new variable."""
+
+we rarely use print inside the fucntion we mostly use the keyword "return"
+
+difference between print vs return inside of a fucntion?
+
+Program:
+
+def say_hello():
+	print("hello")
+	print("how")
+	print("are")
+	print("you")
+
+say_hello()
+hello
+how 
+are 
+you
+
+instead of typing these four print fucntion we can just use the function.
+
+def say_hello(name):
+	print(f"hello {name}")
+
+say_hello("sam")
+hello sam 
+
+always give variable name that makes senes...
+
+def say_hello(name = "default"):
+	print(f"hello {name}")
+
+say_hello()
+
+hello default 
+
+here we put default value for the parameter as "sam"
+if we don't put aruguments here then the default value will be taken and give output
+
+as we see inside the function we will use the "return" mostly...
+
+def add_num(num1,num2)
+	return num1 + num2
+
+add_num(10,20)
+30
+
+by using return we can save the output of the function into a new variable.
+
+def add_num(num1,num2)
+	return num1 + num2
+
+result = add_num(10,20)
+
+result
+
+30
+
+here i use result as a variable to save the function output.

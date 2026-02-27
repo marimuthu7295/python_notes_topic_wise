@@ -1,0 +1,190 @@
+Python Statements:
+
+for loops:
+
+many objets in python are "iterable"
+meaning we can iterate over every elements in the objects.
+such as every element in a list or every character in a string.
+we can use for loops to execute a block of code for every iteration.
+
+execute a block of code for every iteration.
+
+the term iterable means you can "iterate" over the object.
+
+for example you can iterate over every character in a string, iterate over every item in a list, itereate over every key in a dictionary.
+ 
+just think of it as -- a way of going through something.
+
+syntax of a for loop:
+	
+	for variable in sequence:
+
+	
+	my_iterable = [1,2,3]
+	for item_name in my_iterable:
+		print(item_name)
+		
+	--> 1
+	--> 2
+	--> 3
+	here my_iterable is iterable
+		 item_name is iteration variable name
+		 
+		 item_name actually represents the numbers in that list
+		 
+		 for, in - keywords
+		 
+		 for every item_name in this list of 1,2,3.
+		 
+		 
+ mylist = [1,2,3,4,5,6,7,8,9,10]
+ for num in mylist:
+	print(num)
+	
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+mylist = [1,2,3,4,5,6,7,8,9,10]
+for num in mylist:
+	#check for even
+	if num % 2 == 0:
+		print(f"{num}-is a even number")
+	else:
+		print(f"{num}-is a odd number")		
+
+
+mylist = [1,2,3,4,5,6,7,8,9,10]
+for num in mylist:
+	list_num = list_sum + num
+print(list_sum)
+
+
+	
+mystring = "hello world"
+for letter in mystring:
+	print(letter)
+
+
+for letter in "hello world":
+	print(letter)
+		
+for letter in "hello world"
+	print("cool!")
+	
+
+
+tup = (1,2,3)
+for item in tup:
+	printe(item)
+	
+tuple unpacking:
+
+mylist = [(1,2),(3,4),(5,6),(7,8)]
+for item in mylist:
+	print(item)
+	
+(1,2)
+(3,4)
+(5,6)
+(7,8)		 
+
+this kind of data structure is extremly common in python.
+lot of built in python functions actually take advantage of this build in structure and return back tuples inside of a list.
+
+Tuple unpacking.
+
+mylist = [(1,2),(3,4),(5,6),(7,8)]
+for (a,b) in mylist:
+	print(a)
+	
+o/p:
+1
+3
+5
+7
+
+here (1,2) -- (a,b)
+
+this is called tuple unpacking ,, kind of duplicate the structure of the items(1,2), then unpack them, now we can access the individual item, like 1,2,3,4,....
+
+work with lot in when start working with more built-in python functions because a lot of things will return kind of pairs and sequences in this manner where we have a list of tuples.
+
+mylist = [(1,2,3),(5,6,7),(8,9,10)]
+for item in mylist:
+	print(item)
+	
+(1,2,3)
+(5,6,7)
+(8,9,10)
+
+mylist = [(1,2,3),(4,5,6),(7,8,9)]
+for a,b,c in mylist:
+	print(b)
+
+2
+5
+8
+
+it is very useful if we want to reorganize these structure into some other manner.
+
+Iterate through dictionary:
+	
+d = {"k1":1,"k2":2,"k3":3}
+for item in d:
+	print(item)
+	
+o/p:
+k1
+k2
+k3
+
+dic = {"k1":1,"k2":2,"k3":3}
+for item in dic.items():
+	print(item)
+	
+dic = {"k1":1,"k2":2,"k3":3}
+for key,value in dic.items():
+	print(value)
+
+o/p:
+1
+2 
+3
+
+dic = {"k1":1,"k2":2,"k3":3}
+for key,value in dic.items():
+	print(key)
+
+
+o/p:
+k1
+k2
+k3
+
+by default we are iterate through keys
+
+if you wanna iterate through the items you can use tuple unpacking to grab both keys and values
+
+if you only want keys alone use
+
+dic = {"k1":1,"k2":2,"k3":3}
+for key,value in dic.values():
+	print(value)
+	
+then it will only print the values
+
+o/p:
+1
+2
+3
+
+
+that's all for dictionary with tuple, lists, strings, dictionaries.

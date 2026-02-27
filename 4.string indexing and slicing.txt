@@ -1,0 +1,24 @@
+String indexing and slicing
+mystring = “hello world”
+print(mystring[0])
+h
+print(mystring[6])
+w
+mystring = “abcdefghijk”
+print(mystring[2])
+c
+Slicing:
+string[ start: stop: step ]
+mystring = “abcdefghijk” 
+print(mystring[2:])
+cdefghijk
+print(mystring [ : 3]
+abc
+print(mystring [ 3 : 6])
+def
+print(mystring [ :  : ])
+abcdefghijk
+print(mystring [ :  : 2])
+acegik
+print(mystring[ : : -1 ])
+kjihgfedcba
